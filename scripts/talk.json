@@ -1,0 +1,157 @@
+{
+  "basics": [
+    "Which English word do you say most often?",
+    "What small word do people forget to use when they are in a hurry?"
+  ],
+  "expressions": [
+    "When did you last say this to someone?",
+    "How do people say this politely in your country?"
+  ],
+  "pronouns": [
+    "Ask someone in the room a question that uses this word.",
+    "Who do you talk to the most every day?"
+  ],
+  "numbers": ["Which number is special to you, and why?", "What is something you count every day?"],
+  "time": ["What is your favourite time of the day?", "What do you never have enough time for?"],
+  "family": [
+    "Who in your family makes you laugh the most?",
+    "What does your family do together at the weekend?"
+  ],
+  "body": [
+    "What do you do to look after your body?",
+    "Which part of your body gets tired first after a long day?"
+  ],
+  "health": [
+    "What does your family do when someone catches a cold?",
+    "What is one healthy habit you want to start?"
+  ],
+  "feelings": ["When did you last feel like this?", "What helps you when you have a bad day?"],
+  "personality": [
+    "Which friend of yours does this word describe?",
+    "How would your best friend describe you?"
+  ],
+  "clothes": [
+    "What do you wear when you want to feel comfortable?",
+    "What was the last thing you bought to wear?"
+  ],
+  "colors": [
+    "What colour is your room, and would you change it?",
+    "Which colour do you never wear?"
+  ],
+  "food": ["What did you eat today?", "Which dish from your country should everyone try?"],
+  "fruits": ["Which fruit do you eat the most in summer?", "Which fruit do you dislike, and why?"],
+  "vegetables": ["Which vegetable did you hate as a child?", "What do you cook with this at home?"],
+  "drinks": ["What do you drink first in the morning?", "Tea or coffee? Explain your choice."],
+  "kitchen": [
+    "What can you cook without looking at a recipe?",
+    "Who does the cooking in your home?"
+  ],
+  "home": [
+    "Which room do you spend the most time in?",
+    "Describe your dream house in three sentences."
+  ],
+  "household": [
+    "What is the most useful thing in your home?",
+    "What would you buy for your home first if you had the money?"
+  ],
+  "chores": ["Which job at home do you always avoid?", "How do you share the work at home?"],
+  "places": ["Where do you go when you want to be alone?", "What is missing in your town?"],
+  "shopping": [
+    "Do you like shopping online or in a shop?",
+    "What was the best thing you bought this year?"
+  ],
+  "travel": [
+    "How do you usually travel to work or school?",
+    "Which country do you want to visit first?"
+  ],
+  "directions": [
+    "Explain how to get from your home to the nearest shop.",
+    "When did you last get lost?"
+  ],
+  "weather": ["What is the weather like where you are now?", "Which season do you like the least?"],
+  "nature": [
+    "What is the most beautiful place you have seen?",
+    "Do you like the sea or the mountains more?"
+  ],
+  "animals": ["Did you have a pet as a child?", "Which animal are you afraid of?"],
+  "school": [
+    "Which subject was the hardest for you?",
+    "Tell us about a teacher you still remember."
+  ],
+  "jobs": [
+    "What did you want to be when you were a child?",
+    "What is the best thing about your work or studies?"
+  ],
+  "office": ["Do you like working alone or in a team?", "What makes a meeting useful?"],
+  "technology": [
+    "Which app do you open first in the morning?",
+    "Could you live without your phone for a week?"
+  ],
+  "sports": ["Which sport do you like to watch?", "How do you stay active?"],
+  "hobbies": ["What do you do in your free time?", "Which hobby would you like to try?"],
+  "media": ["What was the last film or series you enjoyed?", "Where do you get your news?"],
+  "talking": [
+    "Do you talk more or listen more?",
+    "What do you find hardest about speaking English?"
+  ],
+  "routine": [
+    "Describe your morning from the moment you wake up.",
+    "What do you do before you sleep?"
+  ],
+  "verbs": [
+    "Make a sentence about yesterday with this word.",
+    "Tell us something you want to do this week with this word."
+  ],
+  "movement": ["Do you walk a lot during the day?", "Where did you go last weekend?"],
+  "adjectives": [
+    "Describe something near you with this word.",
+    "What is the opposite of this word? Use it in a sentence."
+  ],
+  "adverbs": [
+    "What do you always do, and what do you never do?",
+    "Use this word to talk about your day."
+  ],
+  "connectors": [
+    "Join two ideas about your day with this word.",
+    "Give a reason why you are learning English."
+  ],
+  "social": ["How did you meet your best friend?", "What makes someone a good friend?"],
+  "care": [
+    "How long do you need to get ready in the morning?",
+    "What do you always pack when you travel?"
+  ],
+  "safety": [
+    "Which emergency number do people call in your country?",
+    "Have you ever helped a stranger?"
+  ],
+  "tools": ["What have you repaired by yourself?", "Who fixes things in your home?"],
+  "society": ["What would you change in your city?", "What are you proud of in your country?"],
+  "life": ["What advice would you give to your younger self?", "What are you thankful for today?"],
+  "phrasal": [
+    "Tell a short story that uses this phrase.",
+    "Make a question for someone in the room with this phrase."
+  ],
+  "actions": ["When do you usually do this?", "Describe a funny moment that uses this word."],
+  "southasian": ["Have you tried this? What did you think?", "Which food makes you think of home?"],
+  "city": [
+    "What is traffic like in your city?",
+    "What is the best way to see your city in one day?"
+  ],
+  "moreverbs": [
+    "Make a sentence about your life with this word.",
+    "Ask someone in the room a question with this word."
+  ],
+  "moreadjectives": [
+    "What or who does this word make you think of?",
+    "Describe a film or a place with this word."
+  ],
+  "phone": ["Do you like calling or texting more?", "How many hours a day do you use your phone?"],
+  "more": [
+    "Make a sentence with this word about something true.",
+    "Where could you hear this word?"
+  ],
+  "slang": [
+    "Do people say something like this in your language?",
+    "Would you say this to your teacher? Why or why not?"
+  ]
+}

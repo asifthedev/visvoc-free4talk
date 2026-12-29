@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Test room</title>
+    <link rel="icon" href="/visvoc-words/icon.png" />
+    <style>
+      body {
+        margin: 0;
+        background: #1c1c26;
+        color: #fff;
+        font: 14px system-ui;
+      }
+      #seats {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(420px, 1fr));
+        gap: 10px;
+        padding: 10px;
+      }
+      iframe {
+        width: 100%;
+        height: 640px;
+        border: 0;
+        border-radius: 8px;
+        background: #fff;
+      }
+      .seat p {
+        display: flex;
+        gap: 8px;
+        margin: 0 0 6px;
+      }
+      .small iframe {
+        width: 260px;
+        height: 64px;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="seats"></div>
+    <script src="/dev/room.js"></script>
+  </body>
+</html>
